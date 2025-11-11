@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <link rel="icon" href="images/icon.jpg" type="image/jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Abyssrooms</title>
+    <meta name="description"
+        content="The Abyssrooms — exploration of mysterious, eerie spaces inspired by the Backrooms concept.">
+    <style>
+        body {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            background: radial-gradient(circle at top, #141414 0%, #0a0a0a 100%);
+            color: #e0e0e0;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            padding: 40px 0 20px;
+            background-color: rgba(20, 20, 20, 0.9);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+        }
+
+        header p {
+            font-size: 14px;
+            opacity: 0.7;
+            margin: 5px 0 0;
+        }
+
+        .title {
+            font-size: 56px;
+            font-weight: 800;
+            /* gradient jako tło */
+            background: linear-gradient(90deg, #b07cff, #6ec6ff);
+            /* prefiks WebKit aby gradient „przykleić” do tekstu */
+            -webkit-background-clip: text;
+            background-clip: text;
+            /* standardowa nazwa */
+            -webkit-text-fill-color: transparent;
+            /* konieczne w WebKit/Blink */
+            color: transparent;
+            /* fallback dla walidatorów/przeglądarki */
+        }
+
+        .level {
+            font-size: 22px;
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        .search-box {
+            margin: 25px auto;
+            width: 300px;
+            background: #1c1c1c;
+            border-radius: 30px;
+            padding: 8px 15px;
+            box-shadow: 0 0 10px rgba(180, 180, 255, 0.2);
+        }
+
+        input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 8px;
+            color: #fff;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .levels {
+            margin-top: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0 15px 60px;
+        }
+
+        .level-item {
+            display: none;
+            font-size: 18px;
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(30, 30, 30, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(90, 90, 255, 0.15);
+            text-align: left;
+            line-height: 1.6;
+        }
+
+        .level-item h2 {
+            text-align: center;
+            color: #b8aaff;
+            margin-bottom: 15px;
+        }
+
+        img {
+            border-radius: 10px;
+            margin-top: 10px;
+            width: 100%;
+            max-width: 675px;
+            height: auto;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        ::selection {
+            background-color: #bfa27a;
+            color: #222;
+        }
+    </style>
+    <script>
+        function searchLevel() {
+            let input = document.getElementById("levelSearch").value.toLowerCase();
+            let levels = document.getElementsByClassName("level-item");
+
+            for (let level of levels) {
+                if (level.dataset.level.includes(input)) {
+                    level.style.display = "block";
+                } else {
+                    level.style.display = "none";
+                }
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <h1 class="title">The Abyssrooms</h1>
+        <p>contact me: <a href="mailto:brume.kontakt@gmail.com"
+                style="color:#8ab4ff; text-decoration:none;">brume.kontakt@gmail.com</a></p>
+        <div class="level">Level Search</div>
+        <div class="search-box">
+            <input type="text" id="levelSearch" placeholder="Search level..." onkeyup="searchLevel()">
+        </div>
+    </header>
+
+    <div class="levels">
+        <div class="level-item" data-level="1">
+            <h2>Level 1 - "The Dark Garden"</h2>
+            <p><strong>Entities:</strong> An owl-like creature hides in the trees and bushes. If you see it, it will run
+                and hide. However, if you see it and it doesn't run, it will attack you, and you will not survive.</p>
+
+            <p><em>Picture of artificial pond:</em></p>
+            <img src="images/level1.jpg" alt="Level 1 Image">
+            <p><em>Picture of trees in garden:</em></p>
+            <img src="images/level1.2.jpg" alt="Level 1 Image">
+
+            <p>On the left side of the garden lies a small artificial pond, its waters dark and opaque. The surface
+                reflects only the dead light of eternal dusk, offering no glimpse of what lurks beneath. The water is
+                never truly still; ripples form without reason, as if something unseen is moving just below. When you
+                stare into the depths, you might catch a glimpse of... something. But the moment you avert your gaze,
+                you're left questioning whether it was real or just a trick of the shadows.</p>
+
+            <p>The garden is shrouded in eternal night. Leaves rustle, and a gentle wind makes the tree branches sway in
+                a silent dance. From time to time, whispers can be heard in the distance, only to vanish when you try to
+                understand them. Occasionally, footsteps echo through the air, yet when you turn around, no one is
+                there. This place seems to have a life of its own, responding to presence but never revealing what truly
+                lies within.</p>
+
+            <p><strong>History of photos: </strong>These photos are from around 2020, when my cousin and I went outside
+                at night to record a video. These are screenshots from that video. Unfortunately, I can’t find the
+                original one, but I’ll keep looking for it.</p>
+
+            <p><strong>These photos are from:</strong> Krzywe Kolo Street, Gora Pulawska, Poland</p>
+            <p><strong>Coordinates:</strong> Pond: 51°24'21.6"N 21°56'05.3"E; closer tree: 51°24'21.2"N 21°56'05.4"E;
+                further tree: 51°24'21.0"N 21°56'05.5"E</p>
+        </div>
+
+        <div class="level-item" data-level="2">
+            <h2>Level 2 - "Never Ending Village"</h2>
+            <p><strong>Entities:</strong> None.</p>
+
+            <p><em>Picture of village:</em></p>
+            <img src="images/level2.jpg" alt="Level 2 Image">
+            <p><em>Second picture of village:</em></p>
+            <img src="images/level2.2.jpg" alt="Level 2 Image">
+
+            <p>This village is never ending. All doors are open, but the only thing in the houses are fridges with food
+                and drinks.</p>
+
+            <p><strong>History of photos: </strong>These photos are from around 2023. They were taken in a village in
+                Poland called Rusiec. It’s just a random street that I thought looked kind of backrooms-like. Perfect
+                for my own version, The Abyssrooms.</p>
+
+            <p><strong>These photos are from:</strong> Szczesliwa Street, Rusiec, Poland</p>
+            <p><strong>Photo location:</strong> 52°04'02.4"N 20°47'47.3"E — 1st is East (camera position), 2nd is West.
+            </p>
+        </div>
+        <div class="level-item" data-level="3">
+            <h2>Level 3 - "Never Ending Fun Cave"</h2>
+            <p><strong>Entities:</strong> A human-like creature with one leg and no expression on its face. It’s very slow, but when you mock it and make it angry, a second leg grows from its body. And then it becomes faster than you.</p>
+
+            <p><em>Picture of fake cave corridor:</em></p>
+            <img src="images/level3.1.jpg">
+            <p><em>Picture of ceiling in the cave:</em></p>
+            <img src="images/level3.jpg">
+
+            <p>This cave is never ending. It has rooms, corridors, and fake exits. The only way to escape is by running straight for 40 hours.</p>
+
+            <p><strong>History of photos:</strong> These photos are from a place where my friend celebrated his birthday. The photos were taken sometime in November 2025.</p>
+
+            <p><strong>These photos are from:</strong> Jerozolimskie Street, Warsaw, Poland</p>
+            <p><strong>Place:</strong> TepFactor Blue City</p>
+            <p><strong>Photo location:</strong> ≈52°12'45.1"N 20°57'20.5"E</p>
+        </div>
+    </div>
+</body>
+
+</html>
